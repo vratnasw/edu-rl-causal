@@ -1,0 +1,18 @@
+data:
+  parquet_path: ../edu-data-pipeline/results/master_panel.parquet
+  scm_adjacency: ../edu-causal-rl/results/scm/adjacency.npy
+  scm_summary: ../edu-causal-rl/results/scm/summary.json
+  world_model_checkpoint: ../edu-world-model/results/checkpoints/best.pt
+  r2_world_model_key: checkpoints/edu-world-model/best.pt
+
+causal:
+  use_do_calculus: true
+  scm_regularization_weight: 0.1
+  backdoor_adjustment: true
+
+training:
+  total_steps: 1000000
+  batch_size: 256
+  lr: 0.0003
+  checkpoint_dir: results/checkpoints
+  seed: 42
